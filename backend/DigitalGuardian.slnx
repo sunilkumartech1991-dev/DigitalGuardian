@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DigitalGuardian.AI/DigitalGuardian.AI.csproj" />
+    <Project Path="src/DigitalGuardian.Api/DigitalGuardian.Api.csproj" />
+    <Project Path="src/DigitalGuardian.Core/DigitalGuardian.Core.csproj" />
+    <Project Path="src/DigitalGuardian.Infrastructure/DigitalGuardian.Infrastructure.csproj" />
+    <Project Path="src/DigitalGuardian.SafetyEngine/DigitalGuardian.SafetyEngine.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/DigitalGuardian.Tests/DigitalGuardian.Tests.csproj" />
+  </Folder>
+</Solution>

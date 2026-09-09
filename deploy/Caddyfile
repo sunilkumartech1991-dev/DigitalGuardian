@@ -1,0 +1,21 @@
+# HTTPS reverse proxy for Digital Guardian production/staging.
+# Caddy obtains Let's Encrypt certificates automatically.
+#
+# DNS (all A records -> your VPS public IP):
+#   digitalfraudsafe.in
+#   www.digitalfraudsafe.in
+#   api.digitalfraudsafe.in
+
+digitalfraudsafe.in {
+	redir https://www.digitalfraudsafe.in{uri} permanent
+}
+
+www.digitalfraudsafe.in {
+	encode gzip
+	reverse_proxy web:3000
+}
+
+api.digitalfraudsafe.in {
+	encode gzip
+	reverse_proxy api:8080
+}

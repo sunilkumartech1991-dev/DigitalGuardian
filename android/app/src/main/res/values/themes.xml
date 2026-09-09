@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DigitalGuardian" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/dg_navy</item>
+        <item name="android:navigationBarColor">@color/dg_background</item>
+        <item name="android:windowBackground">@color/dg_background</item>
+    </style>
+    <style name="Theme.DigitalGuardian.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/dg_navy</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.DigitalGuardian</item>
+    </style>
+</resources>

@@ -1,0 +1,72 @@
+# Production/staging stack — use with:
+#   docker compose -f docker-compose.yml -f docker-compose.staging.yml --env-file .env.staging up -d --build
+#
+# Requires DNS A records for digitalfraudsafe.in, www, and api -> server IP.
+# HTTPS: Caddy (deploy/Caddyfile) on ports 80/443.
+
+services:
+  postgres:
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env.staging}
+
+  api:
+    environment:
+      ASPNETCORE_ENVIRONMENT: Staging
+      ASPNETCORE_URLS: http://+:8080
+      ConnectionStrings__Postgres: Host=postgres;Port=5432;Database=digitalguardian;Username=digitalguardian;Password=${POSTGRES_PASSWORD}
+      ConnectionStrings__Redis: redis:6379
+      Auth__DevMode: ${AUTH_DEV_MODE:-false}
+      Auth__DevOtp: "123456"
+      Auth__JwtSecret: ${AUTH_JWT_SECRET:?Set AUTH_JWT_SECRET in .env.staging}
+      Msg91__AuthKey: ${MSG91_AUTH_KEY:-}
+      Msg91__TemplateId: ${MSG91_TEMPLATE_ID:-}
+      ContactEmail__FromAddress: support@digitalfraudsafe.in
+      ContactEmail__FromName: Digital Guardian
+      ContactEmail__ToAddress: support@digitalfraudsafe.in
+      ContactEmail__SmtpHost: ${CONTACT_SMTP_HOST:-}
+      ContactEmail__SmtpPort: ${CONTACT_SMTP_PORT:-587}
+      ContactEmail__UseSsl: ${CONTACT_SMTP_USE_SSL:-true}
+      ContactEmail__Username: ${CONTACT_SMTP_USERNAME:-support@digitalfraudsafe.in}
+      ContactEmail__Password: ${CONTACT_SMTP_PASSWORD:-}
+      Family__InviteBaseUrl: ${FAMILY_INVITE_BASE_URL:-https://www.digitalfraudsafe.in}
+      Firebase__ProjectId: ${FIREBASE_PROJECT_ID:-}
+      Firebase__CredentialsPath: ${FIREBASE_CREDENTIALS_PATH:-/run/secrets/firebase-service-account.json}
+      Cors__AllowedOrigins__0: https://www.digitalfraudsafe.in
+      Cors__AllowedOrigins__1: https://digitalfraudsafe.in
+    volumes:
+      - ./backend/secrets:/run/secrets:ro
+    ports: !reset []
+
+  web:
+    build:
+      context: .
+      dockerfile: web/Dockerfile
+      args:
+        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-https://api.digitalfraudsafe.in/api/v1}
+        NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-https://www.digitalfraudsafe.in}
+    container_name: dg-web
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_started
+    expose:
+      - "3000"
+
+  caddy:
+    image: caddy:2-alpine
+    container_name: dg-caddy
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - web
+      - api
+
+volumes:
+  caddy_data:
+  caddy_config:

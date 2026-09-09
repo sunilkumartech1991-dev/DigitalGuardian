@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.11" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DigitalGuardian.Core\DigitalGuardian.Core.csproj" />
+    <ProjectReference Include="..\DigitalGuardian.SafetyEngine\DigitalGuardian.SafetyEngine.csproj" />
+    <ProjectReference Include="..\DigitalGuardian.Infrastructure\DigitalGuardian.Infrastructure.csproj" />
+    <ProjectReference Include="..\DigitalGuardian.AI\DigitalGuardian.AI.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+</Project>

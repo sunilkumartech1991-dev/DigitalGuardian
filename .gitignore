@@ -1,0 +1,78 @@
+# Local toolchain (JDK, Android SDK tools — download via scripts)
+.tools/
+
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+.vs/
+TestResults/
+*.DotSettings.user
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment
+.env
+.env.local
+.env.staging
+.env.*.local
+scripts/cloud-shell-deploy.sh
+appsettings.Development.local.json
+appsettings.local.json
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Android signing (never commit)
+android/keystore.properties
+android/keystore/
+*.jks
+*.keystore
+
+android/local.properties
+android/**/build/
+android/**/.cxx/
+*.apk
+*.aab
+
+# iOS
+ios/**/DerivedData/
+ios/**/build/
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+
+# Terraform
+infra/terraform/.terraform/
+infra/terraform/*.tfstate
+infra/terraform/*.tfstate.*
+infra/terraform/.terraform.lock.hcl
+
+# Secrets
+*.pem
+*.key
+secrets/
+
+# Logs
+logs/
+*.log
+
+# Uploads / temp
+uploads/
+tmp/
+
+# Tesseract OCR trained data (download via scripts/download-tessdata.ps1)
+backend/tessdata/*.traineddata

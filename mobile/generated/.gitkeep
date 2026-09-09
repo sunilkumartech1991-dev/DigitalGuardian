@@ -1,0 +1,3 @@
+# Generated mobile API clients (Phase 1)
+# Run: .\scripts\generate-mobile-clients.ps1
+# Source: docs/api/openapi.yaml

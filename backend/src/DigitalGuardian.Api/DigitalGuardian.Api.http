@@ -1,0 +1,6 @@
+@DigitalGuardian.Api_HostAddress = http://localhost:5200
+
+GET {{DigitalGuardian.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

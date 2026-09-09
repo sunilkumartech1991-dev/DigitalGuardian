@@ -1,0 +1,1542 @@
+[
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000001",
+    "scam_type": "digital_arrest",
+    "attack_vector": "video_call",
+    "claimed_organization": ["CBI", "Narcotics Control Bureau"],
+    "language": "hinglish",
+    "threat_patterns": ["threat_of_arrest", "legal_pressure", "urgency", "isolation", "video_call_coercion"],
+    "payment_request": true,
+    "example_content": "Caller on WhatsApp video wearing khaki uniform: 'Main CBI Inspector Verma bol raha hoon. Aapke naam par Dubai se drugs wala parcel pakda gaya hai. Abhi video call pe rahen, phone cut mat kijiye. Verification ke liye ₹2,50,000 security deposit bhejna hoga warna warrant issue ho jayega.'",
+    "recommended_actions": [
+      "End the call immediately and block the number",
+      "Do not transfer money or share bank details",
+      "Report to cybercrime.gov.in with screenshots",
+      "Inform family you are safe — real agencies never demand payment over video call"
+    ],
+    "do_not": [
+      "Stay on video call for hours as instructed",
+      "Transfer money to 'verification' accounts",
+      "Share Aadhaar, PAN, or OTP",
+      "Isolate yourself from family per caller's instructions"
+    ],
+    "reporting_route": {
+      "label": "National Cyber Crime Reporting Portal",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000002",
+    "scam_type": "digital_arrest",
+    "attack_vector": "call",
+    "claimed_organization": ["Enforcement Directorate", "Mumbai Police"],
+    "language": "hi",
+    "threat_patterns": ["threat_of_arrest", "legal_pressure", "urgency", "payment_demand", "isolation"],
+    "payment_request": true,
+    "example_content": "Phone call: 'ED Mumbai se bol rahe hain. Aapke account mein hawala transaction detect hua hai. Aaj shaam tak arrest warrant nikal jayega. Baat family se mat karna — investigation secret hai. Turant ₹5 lakh bail bond UPI par bhejiye.'",
+    "recommended_actions": [
+      "Hang up — ED never calls demanding immediate UPI payment",
+      "Verify through official ED website or local police station in person",
+      "File complaint at cybercrime.gov.in",
+      "Call 1930 if already pressured to pay"
+    ],
+    "do_not": [
+      "Send bail money via UPI to personal accounts",
+      "Follow instructions to hide the call from family",
+      "Share net banking credentials",
+      "Call back numbers provided by the scammer"
+    ],
+    "reporting_route": {
+      "label": "1930 Cyber Crime Helpline",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000003",
+    "scam_type": "digital_arrest",
+    "attack_vector": "whatsapp",
+    "claimed_organization": ["Delhi Police Cyber Cell"],
+    "language": "en",
+    "threat_patterns": ["threat_of_arrest", "legal_pressure", "urgency", "video_call_coercion"],
+    "payment_request": false,
+    "example_content": "WhatsApp message with fake Delhi Police logo: 'You are summoned for cyber fraud case FIR/2026/8842. Join Google Meet link immediately for digital arrest proceedings. Failure to appear will result in immediate detention.'",
+    "recommended_actions": [
+      "Do not join video links from unknown numbers",
+      "Contact Delhi Police via official 100 helpline to verify",
+      "Report the WhatsApp number on cybercrime.gov.in",
+      "Warn others in family WhatsApp groups"
+    ],
+    "do_not": [
+      "Join Google Meet or Zoom links from strangers",
+      "Enable screen sharing during the call",
+      "Pay 'court fees' to avoid arrest",
+      "Share location or live video as proof of compliance"
+    ],
+    "reporting_route": {
+      "label": "National Cyber Crime Reporting Portal",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000004",
+    "scam_type": "digital_arrest",
+    "attack_vector": "call",
+    "claimed_organization": ["NCB", "Customs"],
+    "language": "hinglish",
+    "threat_patterns": ["threat_of_arrest", "legal_pressure", "urgency", "payment_demand"],
+    "payment_request": true,
+    "example_content": "Caller: 'NCB se hoon. Aapke naam ka courier Taiwan se aaya tha jisme MDMA tha. Customs ne pakda hai. Case clear karne ke liye ₹1,80,000 penalty abhi bhejo, warna kal subah arrest ho jayegi.'",
+    "recommended_actions": [
+      "Disconnect and note the caller number",
+      "Real NCB/customs cases are handled through official channels and courts",
+      "Report to cybercrime.gov.in with call time and number",
+      "Consult a lawyer if genuinely worried about legal mail"
+    ],
+    "do_not": [
+      "Pay customs 'penalty' to individual UPI IDs",
+      "Share passport or Aadhaar copies over WhatsApp",
+      "Believe threats of same-day arrest over phone",
+      "Transfer money to avoid 'media exposure'"
+    ],
+    "reporting_route": {
+      "label": "National Cyber Crime Reporting Portal",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000005",
+    "scam_type": "digital_arrest",
+    "attack_vector": "call",
+    "claimed_organization": ["Income Tax Department", "CBDT"],
+    "language": "en",
+    "threat_patterns": ["threat_of_arrest", "legal_pressure", "urgency", "payment_demand", "isolation"],
+    "payment_request": true,
+    "example_content": "Call from spoofed number: 'Income Tax Department. Your PAN XXXX1234X linked to ₹47 lakh undisclosed income. IT raid scheduled tonight. Pay ₹3,20,000 settlement now via UPI to hold the raid. Do not discuss with CA or family until verification complete.'",
+    "recommended_actions": [
+      "Hang up — IT notices come via post, email from @incometax.gov.in, or IT e-filing portal",
+      "Check genuine notices only on incometax.gov.in",
+      "Report spoofed call to cybercrime.gov.in",
+      "Contact your CA through known number, not callback from caller"
+    ],
+    "do_not": [
+      "Pay 'settlement' to personal UPI handles",
+      "Install AnyDesk or TeamViewer as directed",
+      "Share Form 26AS or bank statements over phone",
+      "Keep call secret from family as instructed"
+    ],
+    "reporting_route": {
+      "label": "Income Tax Department — Report Phishing",
+      "url": "https://www.incometax.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000006",
+    "scam_type": "digital_arrest",
+    "attack_vector": "sms",
+    "claimed_organization": ["Supreme Court of India", "CBI"],
+    "language": "hi",
+    "threat_patterns": ["threat_of_arrest", "legal_pressure", "urgency"],
+    "payment_request": false,
+    "example_content": "SMS: 'Supreme Court ne aapke khilaf Contempt notice jari kiya hai. CBI investigation chal rahi hai. Turant is link par case details dekhein aur video hearing join karein: sc-hearing-verify.example.in'",
+    "recommended_actions": [
+      "Delete SMS — courts do not send arrest links via text",
+      "Never open links in such messages",
+      "Report sender to cybercrime.gov.in",
+      "Verify any legal notice only through a licensed advocate"
+    ],
+    "do_not": [
+      "Click links in SMS claiming to be from Supreme Court",
+      "Enter Aadhaar or OTP on linked pages",
+      "Join video hearings via SMS links",
+      "Pay 'court fee' to unknown accounts"
+    ],
+    "reporting_route": {
+      "label": "National Cyber Crime Reporting Portal",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000007",
+    "scam_type": "digital_arrest",
+    "attack_vector": "video_call",
+    "claimed_organization": ["Bangalore Cyber Crime Police", "FedEx"],
+    "language": "hinglish",
+    "threat_patterns": ["threat_of_arrest", "legal_pressure", "urgency", "video_call_coercion", "isolation"],
+    "payment_request": true,
+    "example_content": "WhatsApp video: man in police vest + second person as 'FedEx manager'. 'Aapke naam ka parcel Singapore se illegal documents ke saath pakda gaya. Police custody mein ho virtually. ₹75,000 fine bhejo tabhi release hoga. Camera on rakho, parents ko mat batana.'",
+    "recommended_actions": [
+      "End video call immediately",
+      "Real police do not conduct arrests over WhatsApp video",
+      "Report to local cyber cell and cybercrime.gov.in",
+      "Tell a trusted family member right away"
+    ],
+    "do_not": [
+      "Keep webcam on for hours under duress",
+      "Transfer fine to multiple small UPI payments",
+      "Follow orders to delete call history",
+      "Stay in hotel room alone as 'safe custody' per scammer"
+    ],
+    "reporting_route": {
+      "label": "1930 Cyber Crime Helpline",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000008",
+    "scam_type": "government_impersonation",
+    "attack_vector": "sms",
+    "claimed_organization": ["RBI", "State Bank of India"],
+    "language": "en",
+    "threat_patterns": ["urgency", "payment_demand", "otp_request", "legal_pressure"],
+    "payment_request": false,
+    "example_content": "SMS: 'RBI Alert: Your SBI account KYC expired. Account will be frozen in 24 hours. Update immediately: rbi-kyc-update.example.com — Enter OTP sent to your mobile to verify.'",
+    "recommended_actions": [
+      "Delete SMS — RBI never sends KYC links to individuals",
+      "Check bank alerts only via official bank app or branch",
+      "Report phishing SMS to cybercrime.gov.in and 1930",
+      "Enable SMS fraud filtering if your carrier offers it"
+    ],
+    "do_not": [
+      "Click RBI KYC links in SMS",
+      "Share OTP with anyone",
+      "Call numbers printed in the SMS",
+      "Install apps linked from the message"
+    ],
+    "reporting_route": {
+      "label": "Reserve Bank of India — Report Fraud",
+      "url": "https://www.rbi.org.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000009",
+    "scam_type": "government_impersonation",
+    "attack_vector": "call",
+    "claimed_organization": ["TRAI", "Airtel"],
+    "language": "hi",
+    "threat_patterns": ["urgency", "legal_pressure", "otp_request"],
+    "payment_request": false,
+    "example_content": "Call: 'TRAI se bol rahe hain. Aapke mobile number par illegal WhatsApp activity detect hui hai. 2 ghante mein SIM band ho jayega. OTP batayein verification ke liye, warna police complaint file hogi.'",
+    "recommended_actions": [
+      "Hang up — TRAI does not call individuals for OTP",
+      "Contact Airtel/Jio/Vi via official customer care app",
+      "Report number to cybercrime.gov.in",
+      "Never share OTP over phone"
+    ],
+    "do_not": [
+      "Share OTP claiming SIM verification",
+      "Dial *# codes as instructed by caller",
+      "Install remote access apps for 'network fix'",
+      "Pay 'reactivation fee' via UPI"
+    ],
+    "reporting_route": {
+      "label": "TRAI — Report Spam",
+      "url": "https://www.trai.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000010",
+    "scam_type": "government_impersonation",
+    "attack_vector": "whatsapp",
+    "claimed_organization": ["EPFO", "Ministry of Labour"],
+    "language": "hinglish",
+    "threat_patterns": ["urgency", "payment_demand", "impossible_claim"],
+    "payment_request": true,
+    "example_content": "WhatsApp: 'EPFO Update — Aapke PF account mein ₹18,400 bonus pending hai. Claim karne ke liye ₹499 processing fee UPI karo: epfo-bonus@paytm. Fee ke baad 24 ghante mein amount credit hoga.'",
+    "recommended_actions": [
+      "Check PF balance only on epfindia.gov.in or UMANG app",
+      "EPFO never charges fee via personal UPI for bonus",
+      "Report fraudulent WhatsApp to cybercrime.gov.in",
+      "Block and delete the message"
+    ],
+    "do_not": [
+      "Pay processing fee to personal UPI IDs",
+      "Share UAN and Aadhaar to unknown WhatsApp contacts",
+      "Click shortened links for PF withdrawal",
+      "Believe bonus claims not visible on official portal"
+    ],
+    "reporting_route": {
+      "label": "EPFO — Report Fraud",
+      "url": "https://www.epfindia.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000011",
+    "scam_type": "government_impersonation",
+    "attack_vector": "call",
+    "claimed_organization": ["UIDAI", "Aadhaar"],
+    "language": "hi",
+    "threat_patterns": ["urgency", "legal_pressure", "otp_request", "remote_access_request"],
+    "payment_request": false,
+    "example_content": "Call: 'UIDAI se hoon. Aapka Aadhaar suspend ho raha hai kyunki galat mobile number link hai. OTP bataiye aur AnyDesk install karke screen share kijiye taaki hum link kar saken.'",
+    "recommended_actions": [
+      "Hang up — UIDAI never asks for AnyDesk or OTP by phone",
+      "Update Aadhaar only at uidai.gov.in or Aadhaar centre",
+      "Report call to cybercrime.gov.in",
+      "Check Aadhaar status on mAadhaar app"
+    ],
+    "do_not": [
+      "Install AnyDesk for Aadhaar linking",
+      "Share Aadhaar OTP with callers",
+      "Pay 'reactivation fee' for suspended Aadhaar",
+      "Email Aadhaar copies to addresses given by caller"
+    ],
+    "reporting_route": {
+      "label": "UIDAI — Report Misuse",
+      "url": "https://uidai.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000012",
+    "scam_type": "government_impersonation",
+    "attack_vector": "email",
+    "claimed_organization": ["GST Network", "Central Board of Indirect Taxes"],
+    "language": "en",
+    "threat_patterns": ["urgency", "legal_pressure", "payment_demand"],
+    "payment_request": true,
+    "example_content": "Email from gst-notice@verify-gst.example.in: 'GSTIN 29XXXXX1234X1Z5 — Penalty of ₹42,000 for late filing. Pay within 48 hours via link to avoid prosecution. Download notice: GST_Penalty_8842.pdf.exe'",
+    "recommended_actions": [
+      "Do not open attachments — check notices only on gst.gov.in",
+      "Verify GST compliance via official GST portal login",
+      "Report phishing email to cybercrime.gov.in",
+      "Consult your GST practitioner through known contact"
+    ],
+    "do_not": [
+      "Pay penalty via link in unsolicited email",
+      "Open .exe attachments disguised as PDF",
+      "Share GST portal username and password",
+      "Call phone numbers in the email footer"
+    ],
+    "reporting_route": {
+      "label": "GST Portal — Report Issue",
+      "url": "https://www.gst.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000013",
+    "scam_type": "upi_payment",
+    "attack_vector": "qr",
+    "claimed_organization": ["Local Municipality", "Parking Authority"],
+    "language": "hinglish",
+    "threat_patterns": ["urgency", "payment_demand", "new_recipient_payment"],
+    "payment_request": true,
+    "example_content": "QR sticker on car windshield at mall parking: 'Pay ₹60 parking fee via UPI — Scan QR.' QR opens collect request for ₹4,999 to @parking-fee-verify rather than ₹60 displayed.",
+    "recommended_actions": [
+      "Always verify UPI amount and recipient name before entering PIN",
+      "Use official parking apps or pay at exit booth",
+      "Report tampered QR to mall security and cybercrime.gov.in",
+      "Decline collect requests that do not match expected amount"
+    ],
+    "do_not": [
+      "Enter UPI PIN without checking amount on screen",
+      "Scan random QR codes on vehicles or walls",
+      "Approve collect requests from unknown merchants",
+      "Assume QR sticker is official without branding"
+    ],
+    "reporting_route": {
+      "label": "NPCI — UPI Fraud Reporting",
+      "url": "https://www.npci.org.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000014",
+    "scam_type": "upi_payment",
+    "attack_vector": "sms",
+    "claimed_organization": ["BSES", "Tata Power"],
+    "language": "hi",
+    "threat_patterns": ["urgency", "payment_demand"],
+    "payment_request": true,
+    "example_content": "SMS: 'BSES Alert: Aapka bijli bill ₹3,840 overdue hai. Disconnection kal subah 10 baje. Turant pay karein: upi://pay?pa=bses-bill@ybl&am=3840' (UPI ID is fake, not official BSES handle).",
+    "recommended_actions": [
+      "Pay electricity bills only via official discom website or app",
+      "Verify outstanding amount on BSES/Tata Power portal",
+      "Report fake UPI ID to cybercrime.gov.in and your bank",
+      "Call official customer care number from bill, not SMS"
+    ],
+    "do_not": [
+      "Pay via UPI links in unsolicited SMS",
+      "Trust disconnection threats without checking official portal",
+      "Share consumer number and OTP with SMS sender",
+      "Call back numbers embedded in bill scam SMS"
+    ],
+    "reporting_route": {
+      "label": "National Cyber Crime Reporting Portal",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000015",
+    "scam_type": "upi_payment",
+    "attack_vector": "call",
+    "claimed_organization": ["RBI", "HDFC Bank"],
+    "language": "en",
+    "threat_patterns": ["urgency", "payment_demand", "otp_request", "new_recipient_payment"],
+    "payment_request": true,
+    "example_content": "Caller: 'HDFC Bank fraud department. ₹25,000 debited from your account to Dubai. To reverse, open Google Pay and send ₹25,000 to RBI safe account rbi-refund@oksbi — this is a hold transaction that will bounce back.'",
+    "recommended_actions": [
+      "Hang up — banks never ask you to self-transfer to 'RBI safe account'",
+      "Check transactions in official bank app only",
+      "Call bank using number on debit card back",
+      "Report to cybercrime.gov.in and bank fraud helpline"
+    ],
+    "do_not": [
+      "Send money to yourself via 'refund' UPI as instructed",
+      "Share OTP for 'reversal'",
+      "Believe money will bounce back from RBI UPI ID",
+      "Install screen-sharing apps for 'refund processing'"
+    ],
+    "reporting_route": {
+      "label": "1930 Cyber Crime Helpline",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000016",
+    "scam_type": "upi_payment",
+    "attack_vector": "whatsapp",
+    "claimed_organization": ["Instant Loan App", "NBFC"],
+    "language": "hinglish",
+    "threat_patterns": ["urgency", "payment_demand", "legal_pressure", "new_recipient_payment"],
+    "payment_request": true,
+    "example_content": "WhatsApp from loan recovery agent: 'QuickCash loan ₹15,000 overdue. Pay ₹8,500 settlement to quickcash-settle@paytm abhi, warna CIBIL kharab kar denge aur office mein call karenge. Screenshot bhejo payment ka.'",
+    "recommended_actions": [
+      "Verify loan only through official app or registered NBFC contact",
+      "Report harassment and fake settlement UPI to cybercrime.gov.in",
+      "Block threatening WhatsApp numbers",
+      "Contact legitimate lender via app customer support"
+    ],
+    "do_not": [
+      "Pay settlement to personal UPI not matching lender",
+      "Share contacts or photos under blackmail pressure",
+      "Install unknown loan apps from WhatsApp links",
+      "Grant contacts access to shady loan APKs"
+    ],
+    "reporting_route": {
+      "label": "RBI Sachet Portal — Report Illegal Lenders",
+      "url": "https://sachet.rbi.org.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000017",
+    "scam_type": "upi_payment",
+    "attack_vector": "url",
+    "claimed_organization": ["Amazon", "Flipkart"],
+    "language": "en",
+    "threat_patterns": ["urgency", "payment_demand", "impossible_claim"],
+    "payment_request": true,
+    "example_content": "SMS: 'Amazon refund of ₹2,499 approved for order #408-9921. Amount sent to wrong UPI. Reclaim refund: amazon-refund-portal.example.in — Enter UPI PIN to receive double refund ₹4,998.'",
+    "recommended_actions": [
+      "Check refunds only in Amazon/Flipkart app order section",
+      "Real refunds credit automatically — no PIN entry needed",
+      "Report phishing link to cybercrime.gov.in",
+      "Never enter UPI PIN on third-party websites"
+    ],
+    "do_not": [
+      "Enter UPI PIN on refund websites",
+      "Believe double-refund offers",
+      "Share order details with SMS senders",
+      "Install 'refund tracker' APK from links"
+    ],
+    "reporting_route": {
+      "label": "National Cyber Crime Reporting Portal",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000018",
+    "scam_type": "upi_payment",
+    "attack_vector": "whatsapp",
+    "claimed_organization": ["Blue Dart", "Customs"],
+    "language": "hi",
+    "threat_patterns": ["urgency", "payment_demand", "legal_pressure"],
+    "payment_request": true,
+    "example_content": "WhatsApp: 'Blue Dart se hain. Aapka international parcel customs mein atka hai. ₹2,200 customs duty UPI par bhejiye: bluedart-duty@axl — payment ke baad 24 ghante mein delivery hogi.'",
+    "recommended_actions": [
+      "Track parcels only on official courier website with AWB number",
+      "Customs duties for personal imports follow official procedures",
+      "Report fake courier WhatsApp to cybercrime.gov.in",
+      "Verify delivery issues with seller, not random WhatsApp"
+    ],
+    "do_not": [
+      "Pay customs duty to personal UPI IDs via WhatsApp",
+      "Share AWB and address with unknown contacts",
+      "Click tracking links from unsolicited messages",
+      "Pay 'release fee' under time pressure"
+    ],
+    "reporting_route": {
+      "label": "National Cyber Crime Reporting Portal",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000019",
+    "scam_type": "upi_payment",
+    "attack_vector": "call",
+    "claimed_organization": ["Apollo Hospital", "Emergency Services"],
+    "language": "hinglish",
+    "threat_patterns": ["urgency", "payment_demand", "isolation"],
+    "payment_request": true,
+    "example_content": "Call: 'Apollo Hospital emergency desk. Aapke bete ka accident hua hai Gurgaon mein. Operation ke liye abhi ₹50,000 UPI karo: apollo-urgent@icici — time nahi hai, baat mat karna kisi se.'",
+    "recommended_actions": [
+      "Hang up and call family member directly on known number",
+      "Verify with hospital via official reception number from website",
+      "Report extortion call to police and cybercrime.gov.in",
+      "Never pay under isolated emergency pressure"
+    ],
+    "do_not": [
+      "Send emergency UPI without verifying patient identity",
+      "Stay isolated from family as caller demands",
+      "Share OTP for 'ambulance payment'",
+      "Trust caller ID showing hospital name"
+    ],
+    "reporting_route": {
+      "label": "1930 Cyber Crime Helpline",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000020",
+    "scam_type": "upi_payment",
+    "attack_vector": "whatsapp",
+    "claimed_organization": ["School Administration", "CBSE"],
+    "language": "en",
+    "threat_patterns": ["urgency", "payment_demand", "new_recipient_payment"],
+    "payment_request": true,
+    "example_content": "WhatsApp to parents group impersonating principal: 'Urgent fee revision for Class 10 board exam registration. Pay ₹3,500 to school-fees@upi today — old school account under audit. Send screenshot to this number.'",
+    "recommended_actions": [
+      "Verify fee notices through official school email or in-person admin",
+      "Confirm UPI ID with school office via known landline",
+      "Alert other parents and school management",
+      "Report impersonation to cybercrime.gov.in"
+    ],
+    "do_not": [
+      "Pay fees to new UPI ID without school verification",
+      "Trust WhatsApp messages claiming account under audit",
+      "Share student ID and parent phone in reply",
+      "Forward payment without cross-checking with class teacher"
+    ],
+    "reporting_route": {
+      "label": "National Cyber Crime Reporting Portal",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000021",
+    "scam_type": "upi_payment",
+    "attack_vector": "sms",
+    "claimed_organization": ["Paytm", "NPCI"],
+    "language": "hinglish",
+    "threat_patterns": ["urgency", "otp_request", "payment_demand"],
+    "payment_request": false,
+    "example_content": "SMS: 'Paytm KYC failed. Account block in 2 hours. Complete KYC: paytm-kyc-verify.example.com — OTP aayega, use karo verification ke liye. NPCI mandate hai.'",
+    "recommended_actions": [
+      "Open Paytm only from official app store listing",
+      "KYC updates happen inside official app, not SMS links",
+      "Report phishing to cybercrime.gov.in and Paytm support",
+      "Delete SMS and block sender"
+    ],
+    "do_not": [
+      "Enter OTP on SMS-linked websites",
+      "Share UPI PIN for KYC renewal",
+      "Install APK from link in SMS",
+      "Call helpline numbers provided in fake SMS"
+    ],
+    "reporting_route": {
+      "label": "NPCI — Report UPI Fraud",
+      "url": "https://www.npci.org.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000022",
+    "scam_type": "upi_payment",
+    "attack_vector": "whatsapp",
+    "claimed_organization": ["Matrimonial Agent"],
+    "language": "hi",
+    "threat_patterns": ["payment_demand", "urgency", "impossible_claim"],
+    "payment_request": true,
+    "example_content": "WhatsApp: 'Shaadi profile approve ho gayi. Rishta pakka karne ke liye ₹11,000 gift token UPI karo: shaadi-gift@paytm. Gift ke baad ladki wale kal milenge. Token refundable hai.'",
+    "recommended_actions": [
+      "Never pay token money to unknown matrimonial WhatsApp agents",
+      "Use reputed matrimonial platforms with verified payments",
+      "Report fraud to cybercrime.gov.in",
+      "Meet through family in safe public settings without prepayment"
+    ],
+    "do_not": [
+      "Send gift token via UPI before meeting",
+      "Share biodata with financial details",
+      "Believe refundable token claims",
+      "Pay registration fee via personal UPI repeatedly"
+    ],
+    "reporting_route": {
+      "label": "National Cyber Crime Reporting Portal",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000023",
+    "scam_type": "whatsapp_sms",
+    "attack_vector": "whatsapp",
+    "claimed_organization": ["KBC", "Sony TV"],
+    "language": "hinglish",
+    "threat_patterns": ["impossible_claim", "urgency", "payment_demand"],
+    "payment_request": true,
+    "example_content": "WhatsApp: 'Congratulations! Aap KBC 15 lakh jeet gaye. Prize claim fee ₹9,999 GST ke liye bhejo: kbc-prize@ybl. Winner list Sony TV website par kal publish hogi.'",
+    "recommended_actions": [
+      "KBC never asks winners to pay fees via WhatsApp",
+      "Block sender and report to cybercrime.gov.in",
+      "Warn family members about lottery scams",
+      "Delete message without clicking links"
+    ],
+    "do_not": [
+      "Pay prize claim or GST fee upfront",
+      "Share Aadhaar and bank details for 'verification'",
+      "Call WhatsApp numbers claiming to be KBC office",
+      "Forward scam to others hoping it is real"
+    ],
+    "reporting_route": {
+      "label": "National Cyber Crime Reporting Portal",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000024",
+    "scam_type": "whatsapp_sms",
+    "attack_vector": "sms",
+    "claimed_organization": ["Amazon"],
+    "language": "en",
+    "threat_patterns": ["impossible_claim", "urgency", "payment_demand"],
+    "payment_request": true,
+    "example_content": "SMS: 'Amazon India: You won iPhone 16 in anniversary draw. Claim in 12 hours. Pay ₹1,999 shipping to amzn-gift@apl — Visit amzn-reward.example.in'",
+    "recommended_actions": [
+      "Amazon does not run random SMS prize draws",
+      "Report SMS to cybercrime.gov.in and forward to 1909 (DND)",
+      "Check account alerts only in official Amazon app",
+      "Delete link without opening"
+    ],
+    "do_not": [
+      "Pay shipping for 'free' prizes",
+      "Login to Amazon via SMS links",
+      "Share credit card for 'verification hold'",
+      "Install Amazon 'reward' APK from link"
+    ],
+    "reporting_route": {
+      "label": "National Cyber Crime Reporting Portal",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000025",
+    "scam_type": "whatsapp_sms",
+    "attack_vector": "sms",
+    "claimed_organization": ["Flipkart", "Big Billion Days"],
+    "language": "hinglish",
+    "threat_patterns": ["impossible_claim", "urgency"],
+    "payment_request": false,
+    "example_content": "SMS: 'Flipkart BBD Lucky Draw — Aapne ₹50,000 voucher jeeta! Redeem: flipkart-voucher.example.in/login — Offer 6 ghante mein expire. Login with Flipkart OTP.'",
+    "recommended_actions": [
+      "Flipkart vouchers appear in app wallet, not random SMS",
+      "Report phishing to cybercrime.gov.in",
+      "Open Flipkart only via official app",
+      "Do not enter OTP on third-party sites"
+    ],
+    "do_not": [
+      "Login via SMS voucher links",
+      "Share Flipkart OTP with any website",
+      "Pay 'activation fee' for vouchers",
+      "Forward SMS to friends"
+    ],
+    "reporting_route": {
+      "label": "National Cyber Crime Reporting Portal",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000026",
+    "scam_type": "whatsapp_sms",
+    "attack_vector": "whatsapp",
+    "claimed_organization": ["Jio", "Reliance"],
+    "language": "hi",
+    "threat_patterns": ["impossible_claim", "urgency", "payment_demand"],
+    "payment_request": true,
+    "example_content": "WhatsApp broadcast: 'Jio 25 saal complete — 100GB free data sabko. Claim link: jio-free-data.example.in — Processing fee ₹99 UPI karo taaki SIM par data activate ho sake.'",
+    "recommended_actions": [
+      "Jio offers are announced on jio.com and MyJio app only",
+      "Report fake WhatsApp broadcast to cybercrime.gov.in",
+      "Block and delete message",
+      "Never pay fee for 'free' data offers"
+    ],
+    "do_not": [
+      "Pay activation fee for free data scams",
+      "Click WhatsApp broadcast links",
+      "Share mobile number and OTP",
+      "Install Jio 'update' APK from WhatsApp"
+    ],
+    "reporting_route": {
+      "label": "National Cyber Crime Reporting Portal",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000027",
+    "scam_type": "whatsapp_sms",
+    "attack_vector": "sms",
+    "claimed_organization": ["SBI", "State Bank of India"],
+    "language": "en",
+    "threat_patterns": ["urgency", "otp_request", "legal_pressure"],
+    "payment_request": false,
+    "example_content": "SMS: 'SBI Alert: Suspicious login detected. Account blocked. Verify now or permanent freeze: sbi-secure-login.example.in — OTP will be sent, share with agent on 1800-XXX-XXXX.'",
+    "recommended_actions": [
+      "Access SBI only via YONO app or onlinesbi.sbi",
+      "Bank never asks to share OTP with agents",
+      "Report to SBI phishing email and cybercrime.gov.in",
+      "Call official SBI helpline from bank website"
+    ],
+    "do_not": [
+      "Share OTP with anyone claiming to be SBI",
+      "Login via SMS links",
+      "Call numbers in phishing SMS",
+      "Install remote access for 'account unlock'"
+    ],
+    "reporting_route": {
+      "label": "SBI — Report Phishing",
+      "url": "https://www.onlinesbi.sbi"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000028",
+    "scam_type": "whatsapp_sms",
+    "attack_vector": "whatsapp",
+    "claimed_organization": ["Family Member"],
+    "language": "hinglish",
+    "threat_patterns": ["urgency", "payment_demand", "isolation"],
+    "payment_request": true,
+    "example_content": "WhatsApp from unknown number: 'Beta main Papa bol raha hoon, naya number hai. Phone kharab ho gaya. Urgent ₹15,000 bhej do Google Pay par is number par — baad mein explain karunga, abhi meeting mein hoon.'",
+    "recommended_actions": [
+      "Call family member on their old known number to verify",
+      "Ask a question only real person would know",
+      "Report impersonation to cybercrime.gov.in if money sent",
+      "Enable WhatsApp privacy settings for profile photo"
+    ],
+    "do_not": [
+      "Send money without voice verification on known number",
+      "Trust 'new number' stories under urgency",
+      "Share OTP for 'temporary account'",
+      "Keep request secret from other family"
+    ],
+    "reporting_route": {
+      "label": "1930 Cyber Crime Helpline",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000029",
+    "scam_type": "whatsapp_sms",
+    "attack_vector": "whatsapp",
+    "claimed_organization": ["Part-time Job Recruiter"],
+    "language": "en",
+    "threat_patterns": ["impossible_claim", "payment_demand", "urgency"],
+    "payment_request": true,
+    "example_content": "WhatsApp group invite: 'Earn ₹3,000 daily — like YouTube videos and rate hotels. Pay ₹499 registration to join VIP tasks. First 50 members get ₹10,000 bonus. Admin: @task-earn-admin'",
+    "recommended_actions": [
+      "Legitimate jobs do not require payment to join WhatsApp groups",
+      "Leave group and report to cybercrime.gov.in",
+      "Research company on MCA portal before paying",
+      "Warn others not to join"
+    ],
+    "do_not": [
+      "Pay registration for task-based WhatsApp jobs",
+      "Share bank account for 'salary' before earning",
+      "Complete prepaid task chains",
+      "Recruit friends into pyramid-style task groups"
+    ],
+    "reporting_route": {
+      "label": "National Cyber Crime Reporting Portal",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000030",
+    "scam_type": "whatsapp_sms",
+    "attack_vector": "whatsapp",
+    "claimed_organization": ["Shaadi.com"],
+    "language": "hi",
+    "threat_patterns": ["payment_demand", "urgency", "impossible_claim"],
+    "payment_request": true,
+    "example_content": "WhatsApp: 'Shaadi.com verified match mil gaya. Premium unlock ke liye ₹2,999 pay karo: shaadi-premium@paytm. Payment ke turant baad contact number milega. Offer aaj raat expire.'",
+    "recommended_actions": [
+      "Use official Shaadi.com app for payments only",
+      "Report fake agent to platform support and cybercrime.gov.in",
+      "Never pay personal UPI for 'premium unlock'",
+      "Verify profiles through video call with family present"
+    ],
+    "do_not": [
+      "Pay to personal UPI for matrimonial contacts",
+      "Share intimate photos under pressure",
+      "Trust verified badge claims on WhatsApp",
+      "Send multiple escalating payments for 'verification'"
+    ],
+    "reporting_route": {
+      "label": "National Cyber Crime Reporting Portal",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000031",
+    "scam_type": "whatsapp_sms",
+    "attack_vector": "sms",
+    "claimed_organization": ["ICICI Bank"],
+    "language": "en",
+    "threat_patterns": ["urgency", "otp_request"],
+    "payment_request": false,
+    "example_content": "SMS: 'ICICI Bank: Credit card upgrade approved. Confirm delivery address and OTP to activate limit increase: icici-card-upgrade.example.in'",
+    "recommended_actions": [
+      "Manage cards only via iMobile app or icicibank.com",
+      "Report phishing SMS to bank and cybercrime.gov.in",
+      "Delete link without opening",
+      "Verify upgrade offers by calling number on card back"
+    ],
+    "do_not": [
+      "Enter OTP on SMS-linked websites",
+      "Share CVV for 'limit increase'",
+      "Call numbers in SMS",
+      "Download ICICI 'update' from link"
+    ],
+    "reporting_route": {
+      "label": "ICICI Bank — Report Fraud",
+      "url": "https://www.icicibank.com"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000032",
+    "scam_type": "whatsapp_sms",
+    "attack_vector": "whatsapp",
+    "claimed_organization": ["WhatsApp Support", "Meta"],
+    "language": "hinglish",
+    "threat_patterns": ["urgency", "otp_request", "legal_pressure"],
+    "payment_request": false,
+    "example_content": "WhatsApp message: 'WhatsApp Security Team — Aapka account 24 ghante mein ban hoga illegal forward ke liye. Verify ownership: OTP bhejo jo ab aayega. Official verification code hai.'",
+    "recommended_actions": [
+      "WhatsApp never DMs users asking for OTP",
+      "Enable two-step verification in WhatsApp settings",
+      "Report account to cybercrime.gov.in if compromised",
+      "Never share 6-digit registration OTP"
+    ],
+    "do_not": [
+      "Share OTP with 'WhatsApp Support' chats",
+      "Scan QR codes sent for 'account recovery'",
+      "Pay fee to unban WhatsApp account",
+      "Forward message to all contacts as instructed"
+    ],
+    "reporting_route": {
+      "label": "National Cyber Crime Reporting Portal",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000033",
+    "scam_type": "investment",
+    "attack_vector": "whatsapp",
+    "claimed_organization": ["SEBI Registered Advisor", "Stock Tips Group"],
+    "language": "hinglish",
+    "threat_patterns": ["impossible_claim", "urgency", "payment_demand"],
+    "payment_request": true,
+    "example_content": "Telegram/WhatsApp: 'SEBI registered analyst — 300% return guaranteed on Nifty options. Join premium group ₹5,999/month UPI. Last week HDFC Bank call 400% profit. Screenshot of fake SEBI certificate attached.'",
+    "recommended_actions": [
+      "Verify advisor registration on sebi.gov.in SCORES portal",
+      "SEBI never guarantees returns — report to SEBI and cybercrime.gov.in",
+      "Do not pay for stock tip groups",
+      "Consult registered investment advisor through official channels"
+    ],
+    "do_not": [
+      "Pay subscription to unverified tip groups",
+      "Trade on apps linked from WhatsApp",
+      "Believe guaranteed return screenshots",
+      "Share demat login credentials"
+    ],
+    "reporting_route": {
+      "label": "SEBI SCORES — Complaint Portal",
+      "url": "https://scores.sebi.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000034",
+    "scam_type": "investment",
+    "attack_vector": "url",
+    "claimed_organization": ["Crypto Exchange", "Binance India"],
+    "language": "en",
+    "threat_patterns": ["impossible_claim", "urgency", "payment_demand", "new_recipient_payment"],
+    "payment_request": true,
+    "example_content": "Website crypto-double-india.example.in: 'Deposit USDT via UPI — we convert and double in 24 hours. Min investment ₹10,000. 500 users earned ₹2 lakh yesterday. Live chat support available.'",
+    "recommended_actions": [
+      "No legitimate platform doubles crypto in 24 hours",
+      "Report website to cybercrime.gov.in",
+      "Use only FIU-registered crypto exchanges",
+      "Warn others in investment communities"
+    ],
+    "do_not": [
+      "Deposit to 'doubling' schemes via UPI",
+      "Share wallet seed phrases",
+      "Invest under referral pressure from WhatsApp",
+      "Download trading app outside Play Store without verification"
+    ],
+    "reporting_route": {
+      "label": "FIU-IND — Report Suspicious Virtual Asset Activity",
+      "url": "https://fiuindia.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000035",
+    "scam_type": "investment",
+    "attack_vector": "whatsapp",
+    "claimed_organization": ["Forex Trading Academy", "MetaTrader Partner"],
+    "language": "hi",
+    "threat_patterns": ["impossible_claim", "urgency", "payment_demand"],
+    "payment_request": true,
+    "example_content": "WhatsApp: 'Forex se mahine ka ₹2-5 lakh kamao. ₹15,000 training + demo account. Hamara bot 95% accurate trades deta hai. Aaj join karo to ₹3,000 bonus margin free.'",
+    "recommended_actions": [
+      "Forex trading on unregulated apps is high-risk and often fraudulent",
+      "Verify company registration on MCA portal",
+      "Report to cybercrime.gov.in if defrauded",
+      "Never invest more than you can afford to lose on unregulated platforms"
+    ],
+    "do_not": [
+      "Pay training fee to unknown forex WhatsApp groups",
+      "Allow others to trade on your behalf remotely",
+      "Believe 95% accuracy bot claims",
+      "Keep depositing to recover losses"
+    ],
+    "reporting_route": {
+      "label": "National Cyber Crime Reporting Portal",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000036",
+    "scam_type": "investment",
+    "attack_vector": "whatsapp",
+    "claimed_organization": ["MCX", "Commodity Trading Tips"],
+    "language": "hinglish",
+    "threat_patterns": ["impossible_claim", "urgency", "payment_demand"],
+    "payment_request": true,
+    "example_content": "WhatsApp group: 'MCX crude oil insider tip — buy at 10:30, sell 11:15, 40% profit daily. Pay ₹8,000 margin to admin UPI for live calls. Loss refund guaranteed (fake policy PDF).'",
+    "recommended_actions": [
+      "Insider tips promising fixed daily returns are scams",
+      "Trade commodities only via registered brokers",
+      "Report group to cybercrime.gov.in",
+      "Leave group and block admin"
+    ],
+    "do_not": [
+      "Pay margin to WhatsApp admin for tips",
+      "Share trading account password",
+      "Believe loss-refund guarantee documents",
+      "Recruit friends for commission"
+    ],
+    "reporting_route": {
+      "label": "SEBI SCORES — Complaint Portal",
+      "url": "https://scores.sebi.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000037",
+    "scam_type": "investment",
+    "attack_vector": "sms",
+    "claimed_organization": ["IPO Allotment", "SEBI"],
+    "language": "en",
+    "threat_patterns": ["impossible_claim", "urgency", "payment_demand"],
+    "payment_request": true,
+    "example_content": "SMS: 'IPO Allotment Confirmed — Nykaa follow-on IPO 500 shares allotted. Pay ₹4,200 allotment fee to ipo-allot@ybl to release shares to demat. Deadline today 5 PM.'",
+    "recommended_actions": [
+      "Check IPO allotment on BSE/NSE or registrar website only",
+      "Allotment never requires fee via random UPI",
+      "Report to cybercrime.gov.in",
+      "Verify demat holdings in official broker app"
+    ],
+    "do_not": [
+      "Pay allotment fee to personal UPI",
+      "Click IPO links in SMS",
+      "Share demat BO ID and OTP",
+      "Believe allotment SMS without checking registrar"
+    ],
+    "reporting_route": {
+      "label": "National Cyber Crime Reporting Portal",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000038",
+    "scam_type": "investment",
+    "attack_vector": "whatsapp",
+    "claimed_organization": ["Crypto Mining Pool", "Cloud Mining India"],
+    "language": "hinglish",
+    "threat_patterns": ["impossible_claim", "payment_demand", "urgency"],
+    "payment_request": true,
+    "example_content": "WhatsApp: 'Cloud mining plan — ₹20,000 invest karo, roz ₹800 Bitcoin milega 365 days. Refer 3 friends aur plan free. Payment: mining-pool@paytm'",
+    "recommended_actions": [
+      "Cloud mining with fixed daily BTC payouts is typically Ponzi",
+      "Report to cybercrime.gov.in",
+      "Research company on MCA and avoid referral-heavy schemes",
+      "Do not recruit friends into MLM crypto plans"
+    ],
+    "do_not": [
+      "Invest in referral-based mining pools",
+      "Pay increasing amounts to 'upgrade' mining tier",
+      "Share Aadhaar for 'KYC mining account'",
+      "Believe daily payout screenshots from admins"
+    ],
+    "reporting_route": {
+      "label": "National Cyber Crime Reporting Portal",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000039",
+    "scam_type": "investment",
+    "attack_vector": "call",
+    "claimed_organization": ["Fixed Deposit", "RBI Approved NBFC"],
+    "language": "hi",
+    "threat_patterns": ["impossible_claim", "urgency", "payment_demand"],
+    "payment_request": true,
+    "example_content": "Call: 'Hamari NBFC RBI approved hai. 18% fixed deposit — bank se zyada. Minimum ₹50,000. Aaj paisa bhejo to kal se interest start. WhatsApp par form bhej rahe hain.'",
+    "recommended_actions": [
+      "Verify NBFC on RBI website before any FD",
+      "18% FD with phone solicitation is a red flag",
+      "Report to cybercrime.gov.in and RBI Sachet",
+      "Invest only through known bank or verified NBFC branch"
+    ],
+    "do_not": [
+      "Transfer FD money to personal UPI or unknown account",
+      "Trust 'RBI approved' claims without verification",
+      "Sign forms sent only via WhatsApp",
+      "Share cancelled cheque photo upfront"
+    ],
+    "reporting_route": {
+      "label": "RBI Sachet Portal",
+      "url": "https://sachet.rbi.org.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000040",
+    "scam_type": "investment",
+    "attack_vector": "url",
+    "claimed_organization": ["Digital Gold", "MMTC-PAMP"],
+    "language": "en",
+    "threat_patterns": ["impossible_claim", "urgency", "payment_demand"],
+    "payment_request": true,
+    "example_content": "App gold-trade-pro.example.apk: 'Buy digital gold 20% below market rate. Limited festival offer. Pay via UPI to reseller wallet. Sell anytime at MCX price (fake dashboard shows profit).'",
+    "recommended_actions": [
+      "Buy digital gold only via MMTC-PAMP, SafeGold, or bank apps",
+      "Below-market gold offers are fraudulent",
+      "Report app and UPI ID to cybercrime.gov.in",
+      "Uninstall sideloaded investment APKs"
+    ],
+    "do_not": [
+      "Install gold trading APK outside official stores",
+      "Pay reseller UPI below market price",
+      "Trust in-app profit dashboards",
+      "Invest larger sums to 'unlock withdrawal'"
+    ],
+    "reporting_route": {
+      "label": "National Cyber Crime Reporting Portal",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000041",
+    "scam_type": "job",
+    "attack_vector": "whatsapp",
+    "claimed_organization": ["Amazon", "Work From Home"],
+    "language": "hinglish",
+    "threat_patterns": ["payment_demand", "impossible_claim", "urgency"],
+    "payment_request": true,
+    "example_content": "WhatsApp job offer: 'Amazon WFH — rate products ₹500 per task. Pay ₹2,999 registration + ₹1,500 security deposit UPI. Earn ₹5,000 daily after deposit. Offer ends tonight.'",
+    "recommended_actions": [
+      "Amazon jobs are listed on amazon.jobs only — no registration fee",
+      "Report scam to cybercrime.gov.in",
+      "Search company reviews before paying for WFH",
+      "Never pay security deposit for online tasks"
+    ],
+    "do_not": [
+      "Pay registration for rating/task jobs",
+      "Complete prepaid task chains expecting refund",
+      "Share bank account before verified employment",
+      "Install task apps from WhatsApp APK links"
+    ],
+    "reporting_route": {
+      "label": "National Cyber Crime Reporting Portal",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000042",
+    "scam_type": "job",
+    "attack_vector": "email",
+    "claimed_organization": ["Data Entry Company", "Google Partner"],
+    "language": "en",
+    "threat_patterns": ["payment_demand", "impossible_claim"],
+    "payment_request": true,
+    "example_content": "Email: 'Google Partner data entry — type 500 forms, earn ₹25,000/month. Pay ₹4,999 for software license key. Work from home, no interview. Reply with payment screenshot to activate ID.'",
+    "recommended_actions": [
+      "Legitimate data entry jobs do not sell software licenses upfront",
+      "Verify employer on MCA portal and company website",
+      "Report to cybercrime.gov.in",
+      "Apply via LinkedIn, Naukri, or company careers page"
+    ],
+    "do_not": [
+      "Pay for software license before employment",
+      "Trust Google Partner claims without verification",
+      "Share PAN for 'salary account' before contract",
+      "Accept job without interview or offer letter"
+    ],
+    "reporting_route": {
+      "label": "National Cyber Crime Reporting Portal",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000043",
+    "scam_type": "job",
+    "attack_vector": "call",
+    "claimed_organization": ["Railway Recruitment Board", "SSC"],
+    "language": "hi",
+    "threat_patterns": ["payment_demand", "legal_pressure", "urgency"],
+    "payment_request": true,
+    "example_content": "Call: 'RRB agent bol raha hoon. Aapke SSC form mein problem hai. Selection pakka karne ke liye ₹85,000 booking amount UPI karo. Official nahi kar sakte direct, middleman system hai.'",
+    "recommended_actions": [
+      "Government jobs never sell selection — report to CBI/cybercrime.gov.in",
+      "Check results only on ssc.nic.in or rrbcdg.gov.in",
+      "File police complaint if approached for bribe",
+      "Warn others applying for government exams"
+    ],
+    "do_not": [
+      "Pay bribe for government job selection",
+      "Share application credentials with agents",
+      "Believe middleman selection guarantees",
+      "Transfer money to avoid 'form cancellation'"
+    ],
+    "reporting_route": {
+      "label": "Central Vigilance Commission — Report Corruption",
+      "url": "https://cvc.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000044",
+    "scam_type": "job",
+    "attack_vector": "whatsapp",
+    "claimed_organization": ["Task Platform", "E-commerce Rating"],
+    "language": "hinglish",
+    "threat_patterns": ["payment_demand", "impossible_claim", "urgency"],
+    "payment_request": true,
+    "example_content": "WhatsApp: 'Prepaid task scam — Pay ₹500, get ₹550 back in 10 min. Then ₹2,000 task, ₹2,200 return. Third task ₹10,000 — uske baad paisa freeze ho jata hai aur commission maangte hain.'",
+    "recommended_actions": [
+      "Task scams use escalating prepaid payments — stop at first task",
+      "Report to cybercrime.gov.in with UPI transaction IDs",
+      "Contact bank for fraud dispute immediately",
+      "Do not pay 'commission' to unfreeze balance"
+    ],
+    "do_not": [
+      "Continue prepaid tasks after first successful small return",
+      "Pay commission to withdraw frozen balance",
+      "Share UPI QR for 'merchant verification'",
+      "Recruit others to recover your loss"
+    ],
+    "reporting_route": {
+      "label": "1930 Cyber Crime Helpline",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000045",
+    "scam_type": "job",
+    "attack_vector": "whatsapp",
+    "claimed_organization": ["Overseas Employment Agency", "Dubai Recruiter"],
+    "language": "en",
+    "threat_patterns": ["payment_demand", "urgency", "impossible_claim"],
+    "payment_request": true,
+    "example_content": "WhatsApp: 'Dubai hotel job — ₹45,000/month salary. Visa processing fee ₹35,000 + ticket ₹12,000 pay now. Offer letter attached (fake). HURRY — 2 slots left.'",
+    "recommended_actions": [
+      "Verify overseas recruiters via Ministry of External Affairs emigrate.gov.in",
+      "Legitimate employers rarely ask large upfront visa fees via UPI",
+      "Report to cybercrime.gov.in",
+      "Consult registered placement agent with physical office"
+    ],
+    "do_not": [
+      "Pay visa and ticket fees before signed contract with verified employer",
+      "Share passport scan to unknown WhatsApp agents",
+      "Trust offer letters without embassy verification",
+      "Send multiple fees for 'visa stamp' delays"
+    ],
+    "reporting_route": {
+      "label": "eMigrate — Verify Overseas Employment",
+      "url": "https://emigrate.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000046",
+    "scam_type": "job",
+    "attack_vector": "email",
+    "claimed_organization": ["Internshala", "Startup Internship"],
+    "language": "hinglish",
+    "threat_patterns": ["payment_demand", "impossible_claim"],
+    "payment_request": true,
+    "example_content": "Email: 'Paid internship selected — AI startup Bangalore. Pay ₹1,999 onboarding kit + background verification fee. Stipend ₹15,000/month after 15 days (never paid). Join WhatsApp for onboarding.'",
+    "recommended_actions": [
+      "Internships on Internshala do not charge onboarding fees via email",
+      "Verify on official Internshala portal messaging",
+      "Report fake recruiter to cybercrime.gov.in",
+      "Ask for company GSTIN and verify on MCA"
+    ],
+    "do_not": [
+      "Pay onboarding or background check fees",
+      "Join WhatsApp without verifying company domain email",
+      "Share Aadhaar for 'BGV' before offer letter",
+      "Accept internship without video interview"
+    ],
+    "reporting_route": {
+      "label": "National Cyber Crime Reporting Portal",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000047",
+    "scam_type": "job",
+    "attack_vector": "call",
+    "claimed_organization": ["DTDC Franchise", "Courier Franchise"],
+    "language": "hi",
+    "threat_patterns": ["payment_demand", "impossible_claim", "urgency"],
+    "payment_request": true,
+    "example_content": "Call: 'DTDC franchise available aapke area mein. ₹2 lakh mein franchise milega, mahine ₹80,000 income. Booking amount ₹25,000 abhi bhejo, warna area kisi aur ko de denge.'",
+    "recommended_actions": [
+      "Verify franchise only through official DTDC/Blue Dart corporate website",
+      "Report unauthorized franchise sellers to cybercrime.gov.in",
+      "Visit regional office before any payment",
+      "Search franchise scam reports online"
+    ],
+    "do_not": [
+      "Pay booking amount to phone caller without office visit",
+      "Trust income guarantees for courier franchise",
+      "Share property documents before verification",
+      "Transfer full franchise fee under urgency pressure"
+    ],
+    "reporting_route": {
+      "label": "National Cyber Crime Reporting Portal",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000048",
+    "scam_type": "job",
+    "attack_vector": "whatsapp",
+    "claimed_organization": ["App Testing Job", "Google Play Tester"],
+    "language": "en",
+    "threat_patterns": ["payment_demand", "impossible_claim", "new_recipient_payment"],
+    "payment_request": true,
+    "example_content": "WhatsApp: 'Paid app testing job — download apps and pay ₹100-₹500 per test (you pay first, reimbursed later). After 20 tests, account frozen. Admin asks ₹15,000 deposit to unfreeze earnings.'",
+    "recommended_actions": [
+      "Real app testing jobs pay you — you do not prepay per test",
+      "Stop after first payment request and report to cybercrime.gov.in",
+      "Dispute UPI transactions with bank",
+      "Avoid APK testing jobs from WhatsApp"
+    ],
+    "do_not": [
+      "Prepay for app testing tasks expecting reimbursement",
+      "Pay unfreeze deposit for earnings",
+      "Install unknown APKs on primary phone",
+      "Link bank account to suspicious testing portal"
+    ],
+    "reporting_route": {
+      "label": "National Cyber Crime Reporting Portal",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000049",
+    "scam_type": "remote_access",
+    "attack_vector": "call",
+    "claimed_organization": ["SBI", "Bank Fraud Department"],
+    "language": "hinglish",
+    "threat_patterns": ["remote_access_request", "urgency", "otp_request", "payment_demand"],
+    "payment_request": false,
+    "example_content": "Call: 'SBI fraud team se hoon. Aapke account se ₹50,000 nikalne ki koshish hui. Bachane ke liye AnyDesk code 123456789 batayein aur phone screen share karein. Turant karna hoga.'",
+    "recommended_actions": [
+      "Hang up — banks never use AnyDesk for fraud prevention",
+      "Call SBI helpline using number on passbook",
+      "Report to cybercrime.gov.in",
+      "Uninstall AnyDesk if already installed by scammer"
+    ],
+    "do_not": [
+      "Share AnyDesk or TeamViewer access code",
+      "Enter UPI PIN while screen is shared",
+      "Install remote access apps as directed by caller",
+      "Share OTP during remote session"
+    ],
+    "reporting_route": {
+      "label": "1930 Cyber Crime Helpline",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000050",
+    "scam_type": "remote_access",
+    "attack_vector": "call",
+    "claimed_organization": ["Microsoft Support", "Windows Security"],
+    "language": "en",
+    "threat_patterns": ["remote_access_request", "urgency", "payment_demand"],
+    "payment_request": true,
+    "example_content": "Call with foreign accent: 'Microsoft Security — your Windows license expired and hackers are using your IP. Open TeamViewer, give ID 482 993 112. Pay ₹3,500 for lifetime security patch via UPI.'",
+    "recommended_actions": [
+      "Microsoft does not cold-call about viruses or license",
+      "Hang up and run Windows Update from Settings",
+      "Report to cybercrime.gov.in",
+      "Remove TeamViewer if access was granted"
+    ],
+    "do_not": [
+      "Give TeamViewer access to cold callers",
+      "Pay for 'security patch' via UPI",
+      "Allow remote installation of unknown software",
+      "Share email password for 'Microsoft verification'"
+    ],
+    "reporting_route": {
+      "label": "National Cyber Crime Reporting Portal",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000051",
+    "scam_type": "remote_access",
+    "attack_vector": "whatsapp",
+    "claimed_organization": ["QuickSupport IT", "Airtel Broadband"],
+    "language": "hi",
+    "threat_patterns": ["remote_access_request", "urgency"],
+    "payment_request": false,
+    "example_content": "WhatsApp: 'Airtel broadband technician hoon. Router update ke liye QuickSupport app install karo (AnyDesk variant). Access code bhejo. 10 minute mein speed fix ho jayegi.'",
+    "recommended_actions": [
+      "Airtel technicians do not request remote access via WhatsApp",
+      "Schedule service via Airtel Thanks app or 121",
+      "Report WhatsApp number to cybercrime.gov.in",
+      "Uninstall remote access app if installed"
+    ],
+    "do_not": [
+      "Install QuickSupport/AnyDesk from WhatsApp links",
+      "Share remote access code with unknown contacts",
+      "Keep banking apps open during remote session",
+      "Pay 'router upgrade fee' via UPI after access"
+    ],
+    "reporting_route": {
+      "label": "National Cyber Crime Reporting Portal",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000052",
+    "scam_type": "remote_access",
+    "attack_vector": "call",
+    "claimed_organization": ["RBI", "KYC Department"],
+    "language": "hinglish",
+    "threat_patterns": ["remote_access_request", "urgency", "otp_request", "legal_pressure"],
+    "payment_request": false,
+    "example_content": "Call: 'RBI KYC department. Aapka bank account block list mein hai. AnyDesk install karo, hum aapke phone se KYC complete karenge. OTP aayega — batana mat band karna call.'",
+    "recommended_actions": [
+      "RBI never calls to install AnyDesk for KYC",
+      "Complete KYC only at bank branch or official app",
+      "Report call to cybercrime.gov.in and RBI",
+      "Change banking passwords if AnyDesk was shared"
+    ],
+    "do_not": [
+      "Install AnyDesk for RBI KYC over phone",
+      "Share OTP during remote session",
+      "Allow remote access to banking apps",
+      "Believe account block threats from cold callers"
+    ],
+    "reporting_route": {
+      "label": "Reserve Bank of India — Report Fraud",
+      "url": "https://www.rbi.org.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000053",
+    "scam_type": "remote_access",
+    "attack_vector": "sms",
+    "claimed_organization": ["Income Tax Department", "IT Refund"],
+    "language": "en",
+    "threat_patterns": ["remote_access_request", "urgency", "payment_demand"],
+    "payment_request": false,
+    "example_content": "SMS: 'IT Refund ₹18,420 pending. Install AnyDesk from it-refund-help.example.in to complete e-verification on your phone. Failure to verify in 24 hours forfeits refund.'",
+    "recommended_actions": [
+      "Check refund status only on incometax.gov.in e-filing portal",
+      "IT department never asks to install AnyDesk via SMS",
+      "Report phishing to cybercrime.gov.in",
+      "Delete SMS and do not open link"
+    ],
+    "do_not": [
+      "Install AnyDesk from SMS links",
+      "Share e-filing password during remote access",
+      "Pay 'processing fee' to release refund",
+      "Click IT refund links in text messages"
+    ],
+    "reporting_route": {
+      "label": "Income Tax Department — Report Phishing",
+      "url": "https://www.incometax.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000054",
+    "scam_type": "remote_access",
+    "attack_vector": "call",
+    "claimed_organization": ["Amazon Customer Support", "Refund Team"],
+    "language": "hinglish",
+    "threat_patterns": ["remote_access_request", "urgency", "payment_demand", "new_recipient_payment"],
+    "payment_request": true,
+    "example_content": "Call: 'Amazon refund team — aapko ₹2,000 extra refund mila hai galat tarah se. Wapas bhejna hoga. AnyDesk se PhonePe open karo, hum guide karenge. Galat click se paise kat jayenge warna.'",
+    "recommended_actions": [
+      "Amazon refunds are automatic — no AnyDesk needed",
+      "Contact Amazon via app help section only",
+      "Report to cybercrime.gov.in if remote access was given",
+      "Monitor bank account and change UPI PIN"
+    ],
+    "do_not": [
+      "Allow AnyDesk access to payment apps",
+      "Send 'accidental refund' back under guidance",
+      "Share UPI PIN during screen sharing",
+      "Trust callers knowing partial order details"
+    ],
+    "reporting_route": {
+      "label": "National Cyber Crime Reporting Portal",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  },
+  {
+    "id": "a1b2c3d4-e5f6-4789-a012-000000000055",
+    "scam_type": "remote_access",
+    "attack_vector": "whatsapp",
+    "claimed_organization": ["Antivirus Support", "Quick Heal"],
+    "language": "hi",
+    "threat_patterns": ["remote_access_request", "urgency", "payment_demand"],
+    "payment_request": true,
+    "example_content": "WhatsApp: 'Aapke phone mein virus detect hua hamare server par. Quick Heal support — AnyDesk install karo, code bhejo. Virus hatane ke liye ₹999 UPI karo, warna bank app hack ho jayegi.'",
+    "recommended_actions": [
+      "Antivirus companies do not monitor your phone via WhatsApp",
+      "Install antivirus only from Play Store official listing",
+      "Report to cybercrime.gov.in",
+      "Factory reset phone if remote access was granted"
+    ],
+    "do_not": [
+      "Install AnyDesk for WhatsApp 'virus removal'",
+      "Pay for remote cleaning via UPI",
+      "Share banking apps access during session",
+      "Believe server-side virus detection claims"
+    ],
+    "reporting_route": {
+      "label": "1930 Cyber Crime Helpline",
+      "url": "https://cybercrime.gov.in"
+    },
+    "source": "manual_research",
+    "last_verified": "2026-08-01"
+  }
+]

@@ -1,0 +1,437 @@
+openapi: 3.1.0
+info:
+  title: Digital Guardian API
+  version: 1.0.0
+  description: |
+    Shared API for web free safety tools, Android, and iOS apps.
+    All check endpoints use the same Safety Engine pipeline.
+
+servers:
+  - url: https://api-staging.digitalguardian.in/api/v1
+    description: Staging
+  - url: https://api.digitalguardian.in/api/v1
+    description: Production
+
+tags:
+  - name: Public
+    description: Anonymous web checks (rate limited)
+  - name: Auth
+    description: Registration and login
+  - name: Checks
+    description: Scam check operations
+  - name: Family
+    description: Trusted contacts and alerts (Phase 3+)
+  - name: Subscriptions
+    description: Billing (Phase 5+)
+
+paths:
+  /public/checks:
+    post:
+      tags: [Public]
+      summary: Run anonymous scam check
+      description: |
+        Used by free web tools. Rate limit: 5 checks/day per IP.
+        Does not require authentication. Content not stored long-term for anonymous users.
+      operationId: createPublicCheck
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CheckRequest'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/CheckRequestMultipart'
+      responses:
+        '201':
+          description: Check created
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckResponse'
+        '429':
+          $ref: '#/components/responses/RateLimitExceeded'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+
+  /checks:
+    post:
+      tags: [Checks]
+      summary: Run authenticated scam check
+      description: |
+        Used by mobile apps and logged-in web users.
+        Free tier: 5 checks/month. Paid: unlimited.
+      operationId: createCheck
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CheckRequest'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/CheckRequestMultipart'
+      responses:
+        '201':
+          description: Check created
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckResponse'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '429':
+          $ref: '#/components/responses/QuotaExceeded'
+    get:
+      tags: [Checks]
+      summary: List user check history
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: limit
+          in: query
+          schema:
+            type: integer
+            default: 10
+            maximum: 100
+        - name: offset
+          in: query
+          schema:
+            type: integer
+            default: 0
+      responses:
+        '200':
+          description: Check history
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  items:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/CheckSummary'
+                  total:
+                    type: integer
+
+  /checks/{checkId}:
+    get:
+      tags: [Checks, Public]
+      summary: Get check result (poll async jobs)
+      operationId: getCheck
+      parameters:
+        - $ref: '#/components/parameters/CheckId'
+      responses:
+        '200':
+          description: Check result
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CheckResponse'
+        '404':
+          $ref: '#/components/responses/NotFound'
+
+  /checks/{checkId}/feedback:
+    post:
+      tags: [Checks, Public]
+      summary: Submit feedback on check result
+      operationId: submitFeedback
+      parameters:
+        - $ref: '#/components/parameters/CheckId'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/FeedbackRequest'
+      responses:
+        '204':
+          description: Feedback recorded
+
+  /auth/otp/send:
+    post:
+      tags: [Auth]
+      summary: Send OTP to phone
+      operationId: sendOtp
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [phone]
+              properties:
+                phone:
+                  type: string
+                  example: "+919876543210"
+      responses:
+        '204':
+          description: OTP sent
+
+  /auth/otp/verify:
+    post:
+      tags: [Auth]
+      summary: Verify OTP and receive tokens
+      operationId: verifyOtp
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [phone, otp]
+              properties:
+                phone:
+                  type: string
+                otp:
+                  type: string
+                  minLength: 4
+                  maxLength: 8
+      responses:
+        '200':
+          description: Tokens issued
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AuthTokens'
+
+  /users/me:
+    delete:
+      tags: [Auth]
+      summary: Delete account and all PII
+      security:
+        - bearerAuth: []
+      responses:
+        '204':
+          description: Account deleted
+
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+
+  parameters:
+    CheckId:
+      name: checkId
+      in: path
+      required: true
+      schema:
+        type: string
+        format: uuid
+
+  schemas:
+    CheckType:
+      type: string
+      enum: [message, url, screenshot, phone, qr, payment]
+
+    CategoryHint:
+      type: string
+      enum:
+        - general
+        - whatsapp_sms
+        - government_impersonation
+        - investment
+        - job
+        - upi_payment
+
+    CheckRequest:
+      type: object
+      required: [check_type]
+      properties:
+        check_type:
+          $ref: '#/components/schemas/CheckType'
+        content:
+          type: string
+          description: Text, URL, or phone number depending on check_type
+          maxLength: 10000
+        category_hint:
+          $ref: '#/components/schemas/CategoryHint'
+        locale:
+          type: string
+          enum: [en, hi]
+          default: en
+        payment:
+          type: object
+          description: Required when check_type is payment
+          properties:
+            upi_id:
+              type: string
+            amount:
+              type: number
+            currency:
+              type: string
+              default: INR
+            context:
+              type: string
+              description: Optional narrative context
+
+    CheckRequestMultipart:
+      type: object
+      required: [check_type, file]
+      properties:
+        check_type:
+          type: string
+          enum: [screenshot, qr]
+        category_hint:
+          $ref: '#/components/schemas/CategoryHint'
+        locale:
+          type: string
+          enum: [en, hi]
+        file:
+          type: string
+          format: binary
+
+    RiskLevel:
+      type: string
+      enum: [low, suspicious, high, critical]
+
+    CheckResponse:
+      type: object
+      required: [id, status, risk_score, risk_level]
+      properties:
+        id:
+          type: string
+          format: uuid
+        status:
+          type: string
+          enum: [processing, completed, failed]
+        risk_score:
+          type: integer
+          minimum: 0
+          maximum: 100
+        risk_level:
+          $ref: '#/components/schemas/RiskLevel'
+        scam_category:
+          type: string
+          example: Government impersonation
+        detected_signals:
+          type: array
+          items:
+            type: string
+        do_not:
+          type: array
+          items:
+            type: string
+        recommended_actions:
+          type: array
+          items:
+            type: string
+        confidence_note:
+          type: string
+          example: We cannot confirm this is safe. Please verify independently.
+        reporting_links:
+          type: array
+          items:
+            type: object
+            properties:
+              label:
+                type: string
+              url:
+                type: string
+                format: uri
+        share_url:
+          type: string
+          format: uri
+        created_at:
+          type: string
+          format: date-time
+
+    CheckSummary:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        check_type:
+          $ref: '#/components/schemas/CheckType'
+        risk_score:
+          type: integer
+        risk_level:
+          $ref: '#/components/schemas/RiskLevel'
+        scam_category:
+          type: string
+        created_at:
+          type: string
+          format: date-time
+
+    FeedbackRequest:
+      type: object
+      required: [helpful]
+      properties:
+        helpful:
+          type: boolean
+        comment:
+          type: string
+          maxLength: 1000
+        reported_incorrect:
+          type: boolean
+          default: false
+
+    AuthTokens:
+      type: object
+      properties:
+        access_token:
+          type: string
+        refresh_token:
+          type: string
+        expires_in:
+          type: integer
+        user:
+          $ref: '#/components/schemas/User'
+
+    User:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        phone:
+          type: string
+        tier:
+          type: string
+          enum: [free, personal, family, premium]
+        checks_remaining:
+          type: integer
+          description: Remaining checks this month (free tier)
+
+    Error:
+      type: object
+      properties:
+        code:
+          type: string
+        message:
+          type: string
+
+  responses:
+    BadRequest:
+      description: Invalid request
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Error'
+    Unauthorized:
+      description: Missing or invalid token
+    NotFound:
+      description: Resource not found
+    RateLimitExceeded:
+      description: Anonymous daily limit exceeded (3/day)
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Error'
+          example:
+            code: RATE_LIMIT_EXCEEDED
+            message: You have used your 5 free checks today. Create a free account for more.
+    QuotaExceeded:
+      description: Monthly free tier limit exceeded
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Error'
+          example:
+            code: QUOTA_EXCEEDED
+            message: You have used your 5 free checks this month. Upgrade for unlimited checks.

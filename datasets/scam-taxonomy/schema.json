@@ -1,0 +1,111 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://digitalguardian.in/schemas/scam-case/v1",
+  "title": "ScamIntelligenceCase",
+  "description": "Structured scam intelligence record — core product asset per blueprint Section 8",
+  "type": "object",
+  "required": [
+    "id",
+    "scam_type",
+    "attack_vector",
+    "language",
+    "threat_patterns",
+    "recommended_actions",
+    "reporting_route",
+    "last_verified"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "scam_type": {
+      "type": "string",
+      "enum": [
+        "digital_arrest",
+        "government_impersonation",
+        "upi_payment",
+        "whatsapp_sms",
+        "investment",
+        "job",
+        "remote_access",
+        "courier",
+        "refund",
+        "other"
+      ]
+    },
+    "attack_vector": {
+      "type": "string",
+      "enum": ["call", "sms", "whatsapp", "email", "url", "qr", "video_call", "in_person", "other"]
+    },
+    "claimed_organization": {
+      "type": "array",
+      "items": { "type": "string" },
+      "examples": [["CBI"], ["RBI"], ["Amazon", "Courier"]]
+    },
+    "language": {
+      "type": "string",
+      "enum": ["en", "hi", "hinglish", "ta", "te", "other"]
+    },
+    "threat_patterns": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "threat_of_arrest",
+          "legal_pressure",
+          "urgency",
+          "payment_demand",
+          "otp_request",
+          "remote_access_request",
+          "isolation",
+          "video_call_coercion",
+          "impossible_claim",
+          "new_recipient_payment"
+        ]
+      }
+    },
+    "payment_request": {
+      "type": "boolean"
+    },
+    "urls_domains": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "phone_numbers": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Only when legitimately available from public reports"
+    },
+    "social_engineering_pattern": {
+      "type": "string"
+    },
+    "example_content": {
+      "type": "string",
+      "description": "Sanitized example for eval dataset — no real PII"
+    },
+    "recommended_actions": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "do_not": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "reporting_route": {
+      "type": "object",
+      "properties": {
+        "label": { "type": "string" },
+        "url": { "type": "string", "format": "uri" }
+      }
+    },
+    "source": {
+      "type": "string",
+      "description": "e.g. user_report, public_alert, manual_research"
+    },
+    "last_verified": {
+      "type": "string",
+      "format": "date"
+    }
+  }
+}
